@@ -70,12 +70,7 @@ The level design plays a significant role in the combat. The layout of the city,
 
 # Characters
 
-In "RogueWave", the player character navigates through a post-apocalyptic world as a determined survivor. This character's resilience and resourcefulness are reflected in the gameplay mechanics, as they traverse the cityscape and combat waves of enemies.
-
-As the game progresses, the player encounters other survivors. These characters, while not deeply interactive, serve a crucial role in the gameplay. Each survivor possesses unique skills and knowledge that can aid the player in their journey. Their presence in the game adds a layer of depth and variety to the narrative, reinforcing the player's goal of finding other survivors.
-
-The [enemies](https://github.com/TheWizardsCode/PlaygroundDecember23/wiki/Enemy-Design) in the game, represented by simple geometric shapes, each exhibit distinct behaviors and attack patterns. Despite their minimalist design, these enemies present a diverse range of challenges. Some may aggressively charge at the player, while others might adopt a more defensive stance. This variety in enemy behavior requires the player to continually adapt their strategy, adding to the game's dynamic and fast-paced nature.
-
+The player character navigates through an alien silicon-based world as a determined survivor.  The [enemies](https://github.com/TheWizardsCode/PlaygroundDecember23/wiki/Enemy-Design) in the game, represented by simple geometric shapes, each exhibit distinct behaviors and attack patterns. Despite their minimalist design, these enemies present a diverse range of challenges. Some may aggressively charge at the player, while others might adopt a more defensive stance. This variety in enemy behavior requires the player to continually adapt their strategy, adding to the game's dynamic and fast-paced nature.
 
 # UI
 
