@@ -1,14 +1,16 @@
-# First Person roguelike wave shooter using greybox art
+# RogueWave: First Person roguelike wave shooter using greybox art
+
+RogueWave is a first person wave shooter. As a roguelike players will need to build on-the-fly strategies on each playthrough.
 
 ## Game Concept
 
-In "RogueWave", the player is immersed in a unique first-person perspective, enhancing the intensity and immediacy of the combat. The roguelike element of the game introduces a high level of replayability, as the procedurally generated environment ensures that no two playthroughs are the same. This dynamic environment not only changes the physical layout of the game but also the placement and type of enemies and power-ups, adding an additional layer of strategy and unpredictability.
+"RogueWave" is played from a first-person perspective. As a roguelike it should have a high level of replayability through procedurally generated environments. Each run will not only changes the physical layout of the game but also the placement and type of enemies and power-ups. Consequently, players will need to adapt their strategies on each run, selecting their powerups carefully.
 
-The wave shooter aspect of the game introduces a continuous challenge, as the player must survive wave after wave of enemies. Each wave is more difficult than the last, with more enemies and potentially new types of enemies. This escalating difficulty keeps the game challenging and engaging, as the player must constantly adapt their strategies and tactics to survive.
+The wave shooter aspect of the game means the player must survive wave after wave of [enemies](https://github.com/TheWizardsCode/PlaygroundDecember23/wiki/Enemy-Design). Each wave is more difficult than the last, with more varieties of enemies in ever increasing numbers. This escalating difficulty keeps the game challenging and engaging, as the player must constantly adapt their strategies and tactics to survive.
 
-The game's greybox art style is a distinctive feature that sets it apart from other games in the genre. This minimalist, abstract aesthetic gives the game a unique visual identity, and also allows for a focus on gameplay mechanics and strategy rather than detailed graphics. The greybox art also enhances the game's mysterious and enigmatic atmosphere, as the player navigates through a world of abstract shapes and forms.
+The world in which the game is set is both mysterious and enigmatic, it is a world of abstract shapes and forms. The world is a silicon-based world in which the primary lifeforms are more like computers/robots than biological creatures. This enables the use of minimalist, abstract greybox art that gives the game a unique visual identity, and also allows for a focus on gameplay mechanics and strategy rather than detailed graphics. 
 
-The player's goal in "RogueWave" is not just to survive, but to survive as long as possible. This introduces a competitive element, as players can strive to beat their own best times or compete with others on leaderboards. The game's permadeath feature means that every decision counts, adding a high level of tension and excitement to the gameplay.
+The player's goal in "RogueWave" is not just to survive, but to find an exit from this world back to their own. But does such an exit even exist? This introduces a competitive element, as players can strive to beat their own best times or compete with others on leaderboards. The game's permadeath feature means that every decision counts, adding a high level of tension and excitement to the gameplay.
 
 ## Story
 
