@@ -1,6 +1,4 @@
-# RogueWave: First Person roguelike wave shooter using greybox art
-
-RogueWave is a first person wave shooter. As a roguelike players will need to build on-the-fly strategies on each playthrough.
+RogueWave is a first person roguelike wave shooter using greybox art. As a roguelike players will need to build on-the-fly strategies on each playthrough.
 
 ## Game Concept
 
