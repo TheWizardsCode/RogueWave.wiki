@@ -24,8 +24,6 @@ This process, while saving the player's life, leaves behind any non-organic matt
 
 This adds an element of unpredictability to the gameplay, as the player must quickly adapt to their new surroundings and find additional resources to survive.  Given time, the nanobots can augment the player with additional equipment and skills. This allows the player to both craft equipment and personal upgrades such as grapple guns, weapons and abilities such as wall running.
 
-As the player progresses through the game, they may encounter sympathetic natives who offer assistance. They recognize that enabling the player to escape may be a better outcome since the Nanobots will leave with them. These allies provide valuable aid in combat and share crucial information about the world and the intergalactic portal that represents the player's only hope of returning home.
-
 # Target Audience
 
 "RogueWave" will appeal to a player who appreciates the unpredictability and replayability of roguelike games. They enjoy the challenge of having to adapt to new environments and enemy configurations, and the satisfaction of improving their skills and strategies over time.
