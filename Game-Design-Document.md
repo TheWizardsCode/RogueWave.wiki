@@ -12,21 +12,19 @@ The player's goal in "RogueWave" is not just to survive, but to find an exit fro
 
 ## Story
 
-In "RogueWave", the player is cast as the last surviving member of a human exploration team on a peculiar alien world. This world is inhabited by silicon-based lifeforms that manifest as geometric shapes. The player, equipped with advanced nanotechnology, must navigate this hostile environment in a desperate bid to return home.
+The player is the last surviving member of a human exploration team on a peculiar alien world. This world is inhabited by silicon-based lifeforms that manifest as geometric shapes. The player, equipped with advanced nanotechnology, must navigate this hostile environment in a desperate bid to return home.
 
-The player's nanobots serve multiple functions. They can heal injuries, ensuring the player's survival in this dangerous world. Given sufficient resources, they can also craft ammunition, weapons, armor, and other essential items. This nanotechnology is a crucial tool for survival, providing the player with the means to defend themselves and adapt to the challenges of the alien world.
+The player's nanobots serve three primary functions. They can heal injuries, ensuring the player's survival in this dangerous world. They can also craft ammunition, weapons, armor, and other essential items from resources scavenged in the world. Finally, they are responsible for ensuring the player never actually dies and can respawn, without any equipment collected, to allow another attempt to escape.
 
-However, this nanotechnology is also the source of the player's predicament. The native inhabitants perceive the nanobots as a virus, a threat to their silicon-based life. This has led to their hostile reaction towards the human explorers, resulting in the death of the player's colleagues and the ongoing attacks on the player.
-
-As the player progresses through the game, they encounter sympathetic natives who offer assistance. These allies provide valuable aid in combat and share crucial information about the world and the intergalactic portal that represents the player's only hope of returning home.
+However, this nanotechnology is also the source of the player's predicament. The native inhabitants perceive the nanobots as a virus, a threat to their silicon-based life. This has led to their hostile reaction towards the human explorers. They need to eradicate the virus and those carrying it. This has resulted in the death of the player's colleagues and the ongoing attacks on the player.
 
 In a twist of fate, when the player's colleagues met their untimely end, their nanobots transferred to the player, imbuing them with extraordinary abilities. One such ability is a form of invincibility. When the player is on the brink of death, the nanobots spring into action, disassembling the player's organic matter into individual cells. They then transport these cells to a safe location and reassemble the player. 
 
-This process, while saving the player's life, leaves behind any non-organic matter, including weapons and equipment. Furthermore, the player wakes up in an unfamiliar location, disoriented and without any knowledge of their whereabouts. Fortunately the nanobots will have been able to scavenge some resources and create a small inventory that will give the player a start on another attempt at escape.
+This process, while saving the player's life, leaves behind any non-organic matter, including weapons and equipment. Furthermore, the player wakes up in an unfamiliar location, disoriented and without any knowledge of their whereabouts. Fortunately, the nanobots will have scavenged some starting resources and create a small inventory that will give the player a start on another attempt at escape. 
 
-This adds an element of unpredictability to the gameplay, as the player must quickly adapt to their new surroundings and find additional resources to survive. This unique mechanic also adds a layer of strategy to the game, as the player must balance the use of their "superpowers" with the risk of losing their equipment and being transported to an unknown location.
+This adds an element of unpredictability to the gameplay, as the player must quickly adapt to their new surroundings and find additional resources to survive.  Given time, the nanobots can augment the player with additional equipment and skills. This allows the player to both craft equipment and personal upgrades such as grapple guns, weapons and abilities such as wall running.
 
-The story of "RogueWave" is a tale of survival and adaptation in a strange and hostile world. It adds depth and emotional weight to the gameplay, driving the player to overcome the game's challenges and find a way back home.
+As the player progresses through the game, they may encounter sympathetic natives who offer assistance. They recognize that enabling the player to escape may be a better outcome since the Nanobots will leave with them. These allies provide valuable aid in combat and share crucial information about the world and the intergalactic portal that represents the player's only hope of returning home.
 
 ## Target Audience
 
