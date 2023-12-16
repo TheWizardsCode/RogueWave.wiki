@@ -1,6 +1,6 @@
 RogueWave is a first person roguelike wave shooter using greybox art. As a roguelike players will need to build on-the-fly strategies on each playthrough.
 
-## Game Concept
+# Game Concept
 
 "RogueWave" is played from a first-person perspective. As a roguelike it should have a high level of replayability through procedurally generated environments. Each run will not only changes the physical layout of the game but also the placement and type of enemies and power-ups. Consequently, players will need to adapt their strategies on each run, selecting their powerups carefully.
 
@@ -10,7 +10,7 @@ The world in which the game is set is both mysterious and enigmatic, it is a wor
 
 The player's goal in "RogueWave" is not just to survive, but to find an exit from this world back to their own. But does such an exit even exist? This introduces a competitive element, as players can strive to beat their own best times or compete with others on leaderboards. The game's permadeath feature means that every decision counts, adding a high level of tension and excitement to the gameplay.
 
-## Story
+# Story
 
 The player is the last surviving member of a human exploration team on a peculiar alien world. This world is inhabited by silicon-based lifeforms that manifest as geometric shapes. The player, equipped with advanced nanotechnology, must navigate this hostile environment in a desperate bid to return home.
 
@@ -26,17 +26,13 @@ This adds an element of unpredictability to the gameplay, as the player must qui
 
 As the player progresses through the game, they may encounter sympathetic natives who offer assistance. They recognize that enabling the player to escape may be a better outcome since the Nanobots will leave with them. These allies provide valuable aid in combat and share crucial information about the world and the intergalactic portal that represents the player's only hope of returning home.
 
-## Target Audience
+# Target Audience
 
-"RogueWave" is designed with a specific player in mind - one who enjoys the thrill of roguelike and shooter games. These players are typically those who appreciate the unpredictability and replayability of roguelike games, where each playthrough offers a new experience. They enjoy the challenge of having to adapt to new environments and enemy configurations, and the satisfaction of improving their skills and strategies over time.
+"RogueWave" will appeal to a player who appreciates the unpredictability and replayability of roguelike games. They enjoy the challenge of having to adapt to new environments and enemy configurations, and the satisfaction of improving their skills and strategies over time.
 
-The shooter element of the game appeals to players who enjoy fast-paced, action-packed gameplay. These players value quick reflexes and precision, and the satisfaction of overcoming increasingly difficult waves of enemies. They enjoy the tension and excitement of combat, and the strategic thinking required to effectively use their weapons and power-ups.
+The shooter element is fast-paced and action-packed. However, unlike many shooters players who focus less on quick reflexes and precision will be able to select upgrades that reduce the need for FPS skills, e.g. aim assist, area of effect weaponry and self-healing. While those who excel at fast-pased shooters may choose to focus more on tactical upgrades such as blink abilities and parkour. 
 
-The game's challenging nature is a key appeal for players who enjoy games that test their skills and push their limits. These players are not deterred by the game's permadeath feature, but rather see it as an exciting challenge that adds stakes and tension to the gameplay.
-
-The minimalist, greybox art style of "RogueWave" may also appeal to players who appreciate abstract and unconventional game aesthetics. These players value games that offer a unique visual experience, and see the game's art style as a refreshing departure from more traditional, detailed graphics. They appreciate the way the minimalist art allows for a focus on gameplay mechanics and strategy, and enhances the game's mysterious and enigmatic atmosphere.
-
-## Gameplay
+# Gameplay
 
 In "RogueWave", players are thrust into a fast-paced, action-packed world where survival is the primary goal. The game's core mechanics revolve around navigating through a procedurally generated environment and combating waves of enemies. Each playthrough presents a unique layout, offering a fresh set of challenges and experiences. 
 
@@ -54,7 +50,7 @@ Another superhuman ability granted by the nanobots is wall running. This ability
 
 These superhuman abilities add a layer of depth and strategy to the gameplay. They provide the player with a range of options for navigating the environment and combating enemies, encouraging creative problem-solving and tactical thinking. However, these abilities also consume energy, which must be managed carefully to ensure the player's survival. Balancing the use of these abilities with the need to conserve energy adds an element of challenge and tension to the game, making each decision and action carry weight.
 
-## Art
+# Art
 
 The art style of "RogueWave" is a defining feature of the game. Utilizing greybox art, the game presents a minimalist, abstract aesthetic that sets it apart from many other games in the genre. This style is not just visually distinctive, but also serves a functional purpose. The simplicity of the greybox art allows players to focus on the gameplay mechanics and strategy, without being distracted by detailed graphics.
 
@@ -62,7 +58,7 @@ The environment in "RogueWave" is procedurally generated, which means it changes
 
 The enemies in the game are also represented by simple geometric shapes, each with their own distinct behaviors and attack patterns. The simplicity of the enemy designs allows for a focus on their behaviors and patterns, rather than their visual details. This makes it easier for players to quickly identify different types of enemies and react accordingly. The greybox art style also gives the enemies a mysterious and enigmatic quality, adding to the game's overall atmosphere.
 
-## Level Design
+# Level Design
 
 In "RogueWave", the levels are dynamically constructed from a pool of pre-made buildings, some of which have navigable interiors. These buildings are procedurally arranged within a city environment, creating a unique layout for each playthrough. This urban setting provides a variety of strategic opportunities and challenges, from the high vantage points of rooftops to the confined spaces of building interiors.
 
@@ -70,7 +66,7 @@ The placement of wave spawners is a critical aspect of the level design. These s
 
 The level design plays a significant role in the combat. The layout of the city, the placement of buildings, and the location of wave spawners all affect the difficulty and strategy of each wave. For instance, a level with many tall buildings may provide opportunities for sniping from high ground, while a level with many small buildings may lead to more close-quarters combat. The player must adapt their strategy to the layout of each level, adding a depth of strategy to the gameplay.
 
-## Characters
+# Characters
 
 In "RogueWave", the player character navigates through a post-apocalyptic world as a determined survivor. This character's resilience and resourcefulness are reflected in the gameplay mechanics, as they traverse the cityscape and combat waves of enemies.
 
@@ -79,7 +75,7 @@ As the game progresses, the player encounters other survivors. These characters,
 The [enemies](https://github.com/TheWizardsCode/PlaygroundDecember23/wiki/Enemy-Design) in the game, represented by simple geometric shapes, each exhibit distinct behaviors and attack patterns. Despite their minimalist design, these enemies present a diverse range of challenges. Some may aggressively charge at the player, while others might adopt a more defensive stance. This variety in enemy behavior requires the player to continually adapt their strategy, adding to the game's dynamic and fast-paced nature.
 
 
-## UI
+# UI
 
 The user interface (UI) in "RogueWave" is designed to be minimalist and unobtrusive, complementing the game's greybox art style. It provides the player with essential information without cluttering the screen or distracting from the gameplay.
 
@@ -91,8 +87,7 @@ The UI also includes indicators for the location and status of other survivors i
 
 Overall, the UI in "RogueWave" is designed to enhance the gameplay by providing essential information in a clear and concise manner. It is a key part of the player's experience, helping them navigate the game's challenges and make strategic decisions.
 
-
-## Assets
+# Assets
 
 In "RogueWave", the game assets are a blend of pre-built and custom elements, designed to create a unique and engaging gameplay experience. The user interface, player, and weapon prefabs are provided by the NeoFPS asset. This asset offers a robust and flexible framework for first-person shooter games, and its use in "RogueWave" ensures a smooth and responsive gameplay experience.
 
