@@ -54,9 +54,9 @@ These superhuman abilities add a layer of depth and strategy to the gameplay. Th
 
 # Art
 
-The art style of "RogueWave" is a defining feature of the game. Utilizing greybox art, the game presents a minimalist, abstract aesthetic that sets it apart from many other games in the genre. This style is not just visually distinctive, but also serves a functional purpose. The simplicity of the greybox art allows players to focus on the gameplay mechanics and strategy, without being distracted by detailed graphics.
+Utilizing greybox art, the game presents a minimalist, abstract aesthetic. This style is not just visually distinctive, but also serves a functional purpose. The simplicity of the greybox art allows players to focus on the gameplay mechanics and strategy, without being distracted by detailed graphics.
 
-The environment in "RogueWave" is procedurally generated, which means it changes with each playthrough. This dynamic environment is a key part of the game's roguelike nature, and the greybox art style lends itself well to this. The environment is made up of simple geometric shapes, which can be arranged in countless different configurations to create a wide variety of unique levels.
+The environment is made up of simple geometric shapes, which can be arranged in countless different configurations to create a wide variety of unique levels.
 
 The enemies in the game are also represented by simple geometric shapes, each with their own distinct behaviors and attack patterns. The simplicity of the enemy designs allows for a focus on their behaviors and patterns, rather than their visual details. This makes it easier for players to quickly identify different types of enemies and react accordingly. The greybox art style also gives the enemies a mysterious and enigmatic quality, adding to the game's overall atmosphere.
 
