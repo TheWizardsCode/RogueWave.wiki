@@ -34,21 +34,23 @@ The shooter element is fast-paced and action-packed. However, unlike many shoote
 
 # Gameplay
 
-In "RogueWave", players are thrust into a fast-paced, action-packed world where survival is the primary goal. The game's core mechanics revolve around navigating through a procedurally generated environment and combating waves of enemies. Each playthrough presents a unique layout, offering a fresh set of challenges and experiences. 
+The game's core mechanics revolve around navigating through procedurally generated environments, combating waves of enemies. Each playthrough presents a unique layout, offering a fresh set of challenges and experiences. 
 
-The combat is intense, with the player having to fend off multiple enemies simultaneously. The enemies, generated in waves, increase in difficulty as the game progresses. Quick reflexes, strategic thinking, and effective use of weapons and power-ups are key to survival. 
+Combat is intense, with the player having to fend off multiple enemies simultaneously. The enemies, generated in waves, increase in difficulty as the game progresses. Quick reflexes, strategic thinking, and effective use of weapons and upgrades are key to survival. 
 
-As the game progresses, players will encounter other survivors in the cityscape. These characters will join the player, fighting alongside them and bringing unique skills to the table. This adds a layer of depth and strategy to the gameplay, as each character's skills can significantly affect the outcome of battles. 
-
-However, these characters are not invincible. They can, and sometimes will, fall in combat. When a character dies, their unique skills are lost until the player encounters another survivor. This adds a layer of tension and stakes to the gameplay, as the player must not only protect themselves, but also their allies. The loss of a character can significantly change the dynamics of the game, forcing the player to adapt their strategy and making each playthrough truly unique.
-
-In "RogueWave", the player's nanotechnology not only serves as a tool for survival but also bestows them with superhuman abilities that significantly enhance the gameplay experience. These abilities, fueled by the nanobots, allow the player to perform feats beyond the capabilities of an ordinary human.
-
-One such ability is flight. The player can activate their nanobots to lift them off the ground and soar through the alien landscape. This ability can be used to evade enemies, reach high platforms, or simply traverse the environment more quickly. However, flight consumes energy, which must be managed carefully to avoid running out at a critical moment.
-
-Another superhuman ability granted by the nanobots is wall running. This ability allows the player to defy gravity and run along walls for a short period. Wall running can be used to navigate complex terrain, bypass obstacles, or gain a tactical advantage in combat.
+The player's nanotechnology not only serves as a tool for survival but also bestows them with superhuman abilities that significantly enhance the gameplay experience. These abilities, fueled by the nanobots, allow the player to perform feats beyond the capabilities of an ordinary human. 
 
 These superhuman abilities add a layer of depth and strategy to the gameplay. They provide the player with a range of options for navigating the environment and combating enemies, encouraging creative problem-solving and tactical thinking. However, these abilities also consume energy, which must be managed carefully to ensure the player's survival. Balancing the use of these abilities with the need to conserve energy adds an element of challenge and tension to the game, making each decision and action carry weight.
+
+## Example Upgrades
+
+**Flight**: The player can activate their nanobots to lift them off the ground and soar through the alien landscape. This ability can be used to evade enemies, reach high platforms, or simply traverse the environment more quickly. However, flight consumes energy, which must be managed carefully to avoid running out at a critical moment.
+
+**Wall running**: This ability allows the player to defy gravity and run along walls for a short period. Wall running can be used to navigate complex terrain, bypass obstacles, or gain a tactical advantage in combat.
+
+**Automatic Weapons**: Increase the rate of fire of weapons allowing for more destructive carnage.
+
+**Grappling Hook**: Less controllable than flight, but consuming less energy. Players can use the grappling hook to move through the environment while staying off the ground.
 
 # Art
 
