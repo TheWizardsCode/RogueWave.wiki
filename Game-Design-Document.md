@@ -44,11 +44,25 @@ This adds an element of unpredictability to the gameplay, as the player must qui
 
 # Target Audience
 
+## TL;DR
+
+* Tactical and run and gun FPS shooter fans
+
+## Details
+
 "RogueWave" will appeal to a player who appreciates the unpredictability and replayability of roguelike games. They enjoy the challenge of having to adapt to new environments and enemy configurations, and the satisfaction of improving their skills and strategies over time.
 
 The shooter element is fast-paced and action-packed. However, unlike many shooters players who focus less on quick reflexes and precision will be able to select upgrades that reduce the need for FPS skills, e.g. aim assist, area of effect weaponry and self-healing. While those who excel at fast-pased shooters may choose to focus more on tactical upgrades such as blink abilities and parkour. 
 
 # Gameplay
+
+## TL;DR
+
+* Fight through waves of enemies in procedurally generated levels
+* Strategic players can choose upgrades that assist in the shooter elements resulting in a more tactical gameplay
+* Shooter fans can choose upgrades that enhance the shooter elements resulting in a more run and gun style of game
+
+## Details
 
 The game's core mechanics revolve around navigating through procedurally generated environments, combating waves of enemies. Each playthrough presents a unique layout, offering a fresh set of challenges and experiences. 
 
@@ -57,6 +71,8 @@ Combat is intense, with the player having to fend off multiple enemies simultane
 The player's nanotechnology not only serves as a tool for survival but also bestows them with superhuman abilities that significantly enhance the gameplay experience. These abilities, fueled by the nanobots, allow the player to perform feats beyond the capabilities of an ordinary human. 
 
 These superhuman abilities add a layer of depth and strategy to the gameplay. They provide the player with a range of options for navigating the environment and combating enemies, encouraging creative problem-solving and tactical thinking. However, these abilities also consume energy, which must be managed carefully to ensure the player's survival. Balancing the use of these abilities with the need to conserve energy adds an element of challenge and tension to the game, making each decision and action carry weight.
+
+[Enemies](https://github.com/TheWizardsCode/PlaygroundDecember23/wiki/Enemy-Design) are clearly distinguishable from their silhouettes and colours. Each enemy has a clearly recognizable attack pattern enabling players to plan their responses.
 
 ## Example Upgrades
 
@@ -70,13 +86,29 @@ These superhuman abilities add a layer of depth and strategy to the gameplay. Th
 
 # Art
 
+## TL;DR
+
+* Greybox art throughout
+* Procedurally placed prebuilt structures
+* Focus is on the creation of challenging environments leading to engrossing gameplay
+
+## Details
+
 Utilizing greybox art, the game presents a minimalist, abstract aesthetic. This style is not just visually distinctive, but also serves a functional purpose. The simplicity of the greybox art allows players to focus on the gameplay mechanics and strategy, without being distracted by detailed graphics.
 
-The environment is made up of simple geometric shapes, which can be arranged in countless different configurations to create a wide variety of unique levels.
+The environment is made up of simple geometric shapes designed to encouraged particular play styles, which can be arranged in countless different configurations to create a wide variety of unique levels.
 
 The enemies in the game are also represented by simple geometric shapes, each with their own distinct behaviors and attack patterns. The simplicity of the enemy designs allows for a focus on their behaviors and patterns, rather than their visual details. This makes it easier for players to quickly identify different types of enemies and react accordingly. The greybox art style also gives the enemies a mysterious and enigmatic quality, adding to the game's overall atmosphere.
 
 # Level Design
+
+## TL;DR
+
+* Levels constructed from pre-made structures
+* Combination of open exterior spaces and close quarter interiors
+* Placement of spawners defines the gameplay style
+
+## Details
 
 Levels are dynamically constructed from a pool of pre-made structures, some of which have navigable interiors. These buildings are procedurally arranged within a "city" environment, creating a series of unique layouts for each playthrough. The setting provides a variety of strategic opportunities and challenges, from the high vantage points of rooftops to the confined spaces of building interiors.
 
@@ -86,21 +118,44 @@ The level design plays a significant role in the combat. The layout of the city,
 
 # Characters
 
+## TL;DR
+
+* [enemies](https://github.com/TheWizardsCode/PlaygroundDecember23/wiki/Enemy-Design) simply attack, no dialogue
+* Focus is on predictable patterns of attack
+
+## Details
+
 The player character navigates through an alien silicon-based world as a determined survivor.  The [enemies](https://github.com/TheWizardsCode/PlaygroundDecember23/wiki/Enemy-Design) in the game, represented by simple geometric shapes, each exhibit distinct behaviors and attack patterns. Despite their minimalist design, these enemies present a diverse range of challenges. Some may aggressively charge at the player, while others might adopt a more defensive stance. This variety in enemy behavior requires the player to continually adapt their strategy, adding to the game's dynamic and fast-paced nature.
 
 # UI
+
+## TL;DR
+
+* Simple and unotrusive
+* Critical to display number of enemies left in the current wave
+* Critical to display time to start of the next wave
+
+## Details
 
 The user interface (UI) in "RogueWave" is designed to be minimalist and unobtrusive, complementing the game's greybox art style. It provides the player with essential information without cluttering the screen or distracting from the gameplay.
 
 One of the key elements displayed on the UI is the player's health. This is represented by a simple bar or number at the corner of the screen, allowing the player to easily monitor their health status during combat. The UI also shows the player's current weapon, which can be useful when switching between weapons or deciding on a combat strategy.
 
-Another important element on the UI is the number of enemies remaining in the current wave. This information can help the player gauge their progress and plan their strategy. For example, if there are only a few enemies left, the player might decide to be more aggressive, while a large number of enemies might call for a more defensive strategy.
+Another important element on the UI is the number of enemies remaining in the current wave and the time to the start of the next wave. This information can help the player gauge their progress and plan their strategy. For example, if there are only a few enemies left, the player might decide to be more aggressive, while a large number of enemies might call for a more defensive strategy.
 
 The UI also includes indicators for the location and status of other survivors in later levels. These indicators can help the player keep track of their allies and coordinate their actions. For example, if an ally's health is low, the player might need to provide assistance or adjust their strategy.
 
 Overall, the UI in "RogueWave" is designed to enhance the gameplay by providing essential information in a clear and concise manner. It is a key part of the player's experience, helping them navigate the game's challenges and make strategic decisions.
 
 # Assets
+
+## TL;DR
+
+* NeoFPS is the only paid asset
+* Probuilder constructed Greybox assets for the environment and enemies
+* Customer particle effects and sounds
+
+## Details
 
 In "RogueWave", the game assets are a blend of pre-built and custom elements, designed to create a unique and engaging gameplay experience. The user interface, player, and weapon prefabs are provided by the NeoFPS asset. This asset offers a robust and flexible framework for first-person shooter games, and its use in "RogueWave" ensures a smooth and responsive gameplay experience.
 
