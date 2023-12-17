@@ -21,6 +21,15 @@ The player's goal in "RogueWave" is not just to survive, but to find an exit fro
 
 # Story
 
+## TL;DR
+
+* Player is stranded in a silicon-based world
+* Player is imbued with Nanobots that can upgrade the player and keep them alive
+* Native life forms perceive the Nanobots as a virus
+* Enemies will seek to destroy the player to eradicate the perceived virus
+
+## Details
+
 The player is the last surviving member of a human exploration team on a peculiar alien world. This world is inhabited by silicon-based lifeforms that manifest as geometric shapes. The player, equipped with advanced nanotechnology, must navigate this hostile environment in a desperate bid to return home.
 
 The player's nanobots serve three primary functions. They can heal injuries, ensuring the player's survival in this dangerous world. They can also craft ammunition, weapons, armor, and other essential items from resources scavenged in the world. Finally, they are responsible for ensuring the player never actually dies and can respawn, without any equipment collected, to allow another attempt to escape.
