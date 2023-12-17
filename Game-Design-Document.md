@@ -2,9 +2,18 @@ RogueWave is a first person roguelike wave shooter using greybox art. As a rogue
 
 # Game Concept
 
+## TL;DR
+
+* FPS Roguelike Wave Shooter
+* Nanobots upgrade the player over time
+* Ever increasing wave difficulty
+* Permadeath forces a restart in a new procedurally generated level
+
+## Details
+
 "RogueWave" is played from a first-person perspective. As a roguelike it should have a high level of replayability through procedurally generated environments. Each run will not only changes the physical layout of the game but also the placement and type of enemies and power-ups. Consequently, players will need to adapt their strategies on each run, selecting their powerups carefully.
 
-The wave shooter aspect of the game means the player must survive wave after wave of [enemies](https://github.com/TheWizardsCode/PlaygroundDecember23/wiki/Enemy-Design). Each wave is more difficult than the last, with more varieties of enemies in ever increasing numbers. This escalating difficulty keeps the game challenging and engaging, as the player must constantly adapt their strategies and tactics to survive.
+The wave shooter aspect of the game means the player must survive wave after wave of [enemies](https://github.com/TheWizardsCode/PlaygroundDecember23/wiki/Enemy-Design). Each wave is more difficult than the last, with more varieties of enemies in ever increasing numbers. This escalating difficulty keeps the game challenging and engaging, as the player must constantly adapt their strategies and tactics to survive. Fortunately, the player is imbued with Nanobots that can assist the player by gradually upgrading them as they fight.
 
 The world in which the game is set is both mysterious and enigmatic, it is a world of abstract shapes and forms. The world is a silicon-based world in which the primary lifeforms are more like computers/robots than biological creatures. This enables the use of minimalist, abstract greybox art that gives the game a unique visual identity, and also allows for a focus on gameplay mechanics and strategy rather than detailed graphics. 
 
