@@ -2,7 +2,7 @@ This page describes how to setup the project in Unity and outlines the dev scene
 
 1. Checkout the [source](https://github.com/TheWizardsCode/PlaygroundDecember23)
 2. Add the project to the Unity Hub
-3. Open the project in Unity 2022.3.12f1
+3. Open the project in Unity 2022.3.16f1
 4. Import Neo FPS v1.1.27 - Note Neo FPS Hub will tell you the layers and pipelines are not setup correctly, they are, ignore the error (if you own it, if not don't worry, you will still be able to contribute)
 5. Open the `Enemy Dev` or `Level Dev` scene
 
