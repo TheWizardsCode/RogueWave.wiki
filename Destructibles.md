@@ -17,9 +17,15 @@ A simple destructible is a single model that will be destroyed in a single event
 11. Add a `Basic Damage Handler`
 12. Optionally add a `Simple Surface`
 
+Note that it is possible to have the model and the managers on the same object. This is, in fact, more performant, however, it is less flexible. We recommend using the approach above initially and once a design is finalized then it can be optimized by collapsing the hierarchy.
+
 # Multi-Stage Destruction
 
 If you want to have the overall structure destructible in stages then you will need one child for each stage. You can see an example of this in `Assets/_Dev/Prefabs/Buildings/Control Center.prefab`.
 
 1. Create a root Game Object
 2. Create one or more destructible objects, as described above, as children
+
+![image](https://github.com/TheWizardsCode/RogueWave/assets/250240/f6e58a78-2973-482f-a8f1-36fb4db4806f)
+![image](https://github.com/TheWizardsCode/RogueWave/assets/250240/3c716895-d23f-437b-a4eb-a719f08367ab)
+
