@@ -8,11 +8,9 @@ This page describes how to setup the project in Unity and outlines the dev scene
 
 When developing it is often desirable to configure a scene specifically for the work being done, there are a number in the repo already. These are discussed below, but you should feel free to create your own if none of these suit.
 
-## Dedicated development scenes
-
 The first thing to do is identify or create a dedicated development scene for each major category of work. In this document we will look at how to setup a scene for developing the Level Generator. The current version of this scenes can be found at `Assets/_Dev/Scenes Dev/Level Dev.unity`
 
-### Minimum Scene Content
+# Minimum Scene Content
 
 Each dev scene will need at least the following content:
 
@@ -25,7 +23,7 @@ Each dev scene will need at least the following content:
 
 ![image](https://github.com/TheWizardsCode/RogueWave/assets/250240/8de38505-3a1c-4428-9f95-b49304693e11)
 
-### Configuring the scene
+# Configuring the scene
 
 Most of the configuration for the scene is done in the `RogueWave_Test_Game_Mode` prefab. Even more specifically in the `Rogue Wave Game Mode` component. The most important settings are:
 
@@ -34,7 +32,7 @@ Most of the configuration for the scene is done in the `RogueWave_Test_Game_Mode
 
 ![image](https://github.com/TheWizardsCode/RogueWave/assets/250240/9619398e-0469-4124-bfe6-a5459de2b563)
 
-#### Level Definition
+## Level Definition
 
 There are a number things you can do to customize the generated level and make it easier for you to test whatever you are working on. These are mostly set in the `Level Definition` set in the above step.
 
@@ -47,5 +45,6 @@ Some things to consider:
 * Lower the Max Alive number to ensure you do not get overrun by enemies
 * Use pre-placed tiles to ensure that your test level has everything you need in it
 
+![image](https://github.com/TheWizardsCode/RogueWave/assets/250240/8a7ae1f9-f1eb-4f35-8df0-988537f4b69f)
 
 
