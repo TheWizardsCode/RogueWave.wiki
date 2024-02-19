@@ -2,7 +2,9 @@ We want the entire environment to be destructible so this is an important docume
 
 # Simple Destructible
 
-A simple destructible is a single model that will be destroyed in a single event. See `Assets/_Dev/Prefabs/Destructible/Destructible Wall.prefab` as an example.
+A simple destructible is a single model that will be destroyed in a single event. See `Assets/_Dev/Prefabs/Buildings/Pyramid.prefab` as an example.
+
+![image](https://github.com/TheWizardsCode/RogueWave/assets/250240/37bc6743-874c-48ae-9dc6-746d8158d097)
 
 1. Create a root object for your destructible
 2. Add a `Basic Health Manager` script and set the health value appropriately. As a guide early game weapons do around 10-40 damage.
@@ -12,10 +14,15 @@ A simple destructible is a single model that will be destroyed in a single event
 6. Set the particle density. The higher this is set the more particles will be created, and thus the more expensive the effect will be.
 7. Set the explosive force. This is how much initial force is placed on the particles moving outward from the center of the model.
 8. Optionally add `Unscaled Particles`, these are additional particle effects that will be created, but not scaled with the model.
+
+![image](https://github.com/TheWizardsCode/RogueWave/assets/250240/d667efdd-5ee0-417d-a67d-8b30fc2b4a20)
+
 9. Create a child containing the model.
 10. Ensure there is a (non-trigger) collider on the model
 11. Add a `Basic Damage Handler`
 12. Optionally add a `Simple Surface`
+
+![image](https://github.com/TheWizardsCode/RogueWave/assets/250240/e2665930-89e6-4276-a17b-354faa3d7846)
 
 Note that it is possible to have the model and the managers on the same object. This is, in fact, more performant, however, it is less flexible. We recommend using the approach above initially and once a design is finalized then it can be optimized by collapsing the hierarchy.
 
