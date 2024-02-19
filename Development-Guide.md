@@ -40,11 +40,10 @@ Some things to consider:
 
 * Set a seed so the generated level is always the same
 * Limit the available tiles to keep the level focused on what you are doing
-* Set the number of spawners to a low number, or even 0, to ensure you are not disturbed by enemies if you don't want to be
 * If you have enemies in the level you can control which are spawned using the `Wave Definitions`
 * Lower the Max Alive number to ensure you do not get overrun by enemies
-* Use pre-placed tiles to ensure that your test level has everything you need in it
+* Use pre-placed tiles to ensure that your test level has everything you need in it, for example specific buildings and spawners
 
-![image](https://github.com/TheWizardsCode/RogueWave/assets/250240/8a7ae1f9-f1eb-4f35-8df0-988537f4b69f)
+![image](https://github.com/TheWizardsCode/RogueWave/assets/250240/d682d849-88a8-468f-b16b-afc0343cd23a)
 
 
