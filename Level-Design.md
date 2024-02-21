@@ -45,6 +45,8 @@ If no defined tile is legal then the `Empty Tile` we selected above will be plac
 
 This process is repeated until all tiles have a tile type assigned. At which point the content of the tiles are generated. We'll not go into how the content is generated just yet, we'll come back to that later. For now we want to focus on how we define what tiles can be placed next to one another. This is done within the `TileDefinition` Scriptable Object. You can find our current `TileDefinition`'s in `Assets/_Dev/Resources/Levels/Tiles`, new ones can be created with a right click in the project view and selecting `Create -> Rogue Wave -> Level Definition`.
 
+Note, in many cases you will want your constraints to be the same in each direction. To assist in this there is a button to copy the xPositive constraints into any empty constraints. 
+
 ## The simplest possible Tile Definition
 
 Let's start simple. Take a look at `Assets/_Dev/Resources/Levels/Tiles/Spawner`. This is a Tile Definition that will place a Spawner in a random place on the map. It contains a number of fields, the first two of which `Bottom Left Boundary` and `Top Right Boundary` will be discussed in the next section. The others are:
