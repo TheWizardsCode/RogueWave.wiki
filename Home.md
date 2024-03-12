@@ -1,4 +1,4 @@
-This is a fun, sprint project starting on Dec 20th 2023 and ending Dec 29th 2023. It is designed to allow us to try out some new gamedev skills. This is a not a competitive game jam, it's a collaborative learning experience.
+This is a Unity template for a First Person, Roguelite, Wave Shooter. Grab it and make your game. Note that while this is open source you do need a copy of the excellent [Neo FPS](https://bit.ly/NeoFPS) asset.
 
 Start with the [Game Design Document](https://github.com/TheWizardsCode/PlaygroundDecember23/wiki/Game-Design-Document) to get an idea of what the game will be.
 
