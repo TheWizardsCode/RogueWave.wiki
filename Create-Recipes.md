@@ -1,4 +1,32 @@
-# Debugging
+# Recipes
+
+Recipes are how we describe upgrades. They are Scriptable Objects which describe the upgrade in detail. The majority of information is in the `AbstractRecipe` class. Upgrade specific information is in an appropriate class that extends `AbstractRecipe`. 
+
+They are created using the `Create -> Rogue Wave -> Recipe -> RECIPE TYPE` menu options.
+
+Let's take a look at a `WeaponRecipe` first.
+
+## Weapon Recipe
+
+Here's the recipe for the Pistol weapon:
+
+![image](https://github.com/TheWizardsCode/RogueWave/assets/250240/acfb2d3f-f20c-4e28-a395-1141ba528b18)
+
+We try to ensure that there are tooltips for all fields and thus we will not describe each field in full here, we will describe the purpose of groups of fields.
+
+The first section is fairly self explanatory. It is the data for the UI.
+
+Next up we have the metadata that defines when the recipe should be considered as an offering for the player. This information is used by the system to decide which of the recipes are best to be offered in any given circumstance. 
+
+The build section describes how the game should treat the recipe. That is, whether the item is consumable (use once) or not, whether the player can stack multiple versions of the recipe (e.g. 3 of the +10% speed upgrades gives 3 distinct 10% boosts, compounding), etc.
+
+The feedback section describes the visual and audio feedbacks that should be used when the recipe is offered or built. 
+
+If the recipe produces an item, as this one does, then the item is defined as a NeoFPS pickup. 
+
+The final section here is unique to weapons and defines the associated Ammo recipe for this weapon.
+
+# Debugging Recipes
 
 Sometimes you need to ensure that a character has a specific recipe in order to test things. You can easily do this in the `Assets/_Dev/Scenes Dev/Nanobot Dev` scene. It's also possible to do it in normal gameplay.
 
