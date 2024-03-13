@@ -4,9 +4,16 @@ Recipes are how we describe upgrades. They are Scriptable Objects which describe
 
 They are created using the `Create -> Rogue Wave -> Recipe -> RECIPE TYPE` menu options.
 
-Let's take a look at a `WeaponRecipe` first.
+There are two broad categories of recipes:
 
-## Weapon Recipe
+* Item recipes - these will typically produce an in-game item, such as a weapon, a health pack or ammunition
+* Stat recipes - there alter a game statistic in some way, such as increase movement speed, or ammunition damage
+
+Once an Item Recipe is acquired the player will usually need to build the item using the recipe as a separate action. Stat recipes, however, will often be applied upon recipe of the recipe.
+
+Let's take a look at an item recipe first, the `WeaponRecipe`.
+
+## Item (Weapon) Recipe
 
 Here's the recipe for the Pistol weapon:
 
@@ -25,6 +32,12 @@ The feedback section describes the visual and audio feedbacks that should be use
 If the recipe produces an item, as this one does, then the item is defined as a NeoFPS pickup. 
 
 The final section here is unique to weapons and defines the associated Ammo recipe for this weapon.
+
+## Stat (Ammo Damage) Recipe
+
+Most of the content is the same for stat recipes, but the final section describes the modifier to apply rather than the item that should be built.
+
+![image](https://github.com/TheWizardsCode/RogueWave/assets/250240/92257a32-7dca-4f41-9f76-7f0673fd895e)
 
 # Debugging Recipes
 
