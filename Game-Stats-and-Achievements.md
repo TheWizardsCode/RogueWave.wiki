@@ -12,6 +12,7 @@ In this section we will add a counter for the number of spawners destroyed.
 * Select `Create -> Rogue Wave -> Stats -> Game Stat`
 * Name the stat (in our case we will use "Spawners Destroyed")
 * Configure the stat in the inspector:
+
 ![image](https://github.com/TheWizardsCode/RogueWave/assets/250240/c8437469-dd78-4bd5-a682-40e79d9f9d9c)
 
 ## Updating the Stat in Code
@@ -51,3 +52,19 @@ Enabling this stat in steam is super simple since our `GameStatManager` will aut
 ![image](https://github.com/TheWizardsCode/RogueWave/assets/250240/6f6b6c72-7e3a-42a0-ac39-66b3ebb56d9f)
 
 Don't forget to publish the changes, then rerun the above test.
+
+## Adding an Achievement
+
+Now that we have a stat we can add an Achievement related to it. We'll add an achievement that unlocks when 5 spawners have been destroyed.
+
+## Creating the Scriptable Object
+
+As with stats we store the details of our Achievement in a Scriptable Object. To create a new one follow these steps:
+
+
+* Right click in `Assets/_Dev/Resources/Game Stats`
+* Select `Create -> Rogue Wave -> Stats -> Achievement`
+* Name the Achievement (in our case we will use "Spawners Destroyed (5)")
+* Configure the achievement in the inspector:
+
+![image](https://github.com/TheWizardsCode/RogueWave/assets/250240/0322fa5b-fb7b-43d8-9e41-e13cf1920c71)
