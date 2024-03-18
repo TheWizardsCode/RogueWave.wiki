@@ -66,7 +66,7 @@ As with stats we store the details of our Achievement in a Scriptable Object. To
 * Name the Achievement (in our case we will use "Spawners Destroyed (5)")
 * Configure the achievement in the inspector:
 
-![image](https://github.com/TheWizardsCode/RogueWave/assets/250240/c3c4c532-a132-4d5d-a496-1d582febcffb)
+![image](https://github.com/TheWizardsCode/RogueWave/assets/250240/36517bfd-fb57-4a37-ac36-dca1abd0d04e)
 
 That is it, you don't need to do anything else to enable the achievement in game, although if you are using SteamWorks there is still a little work to do.
 
