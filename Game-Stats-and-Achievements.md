@@ -67,4 +67,4 @@ As with stats we store the details of our Achievement in a Scriptable Object. To
 * Name the Achievement (in our case we will use "Spawners Destroyed (5)")
 * Configure the achievement in the inspector:
 
-![image](https://github.com/TheWizardsCode/RogueWave/assets/250240/0322fa5b-fb7b-43d8-9e41-e13cf1920c71)
+![image](https://github.com/TheWizardsCode/RogueWave/assets/250240/c23ae27b-139f-4818-920e-5683824967ea)
