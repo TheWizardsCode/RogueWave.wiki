@@ -25,7 +25,7 @@ In order to update this stat the `GameStatsManager` needs to know about it. So w
 
 Updating this stat requires us to subscribe to the `OnDestroyed` event of all spawners. To subscribe to this we need to know when a spawner is created by the level generator. This requires that we are subscribed to the `OnSpawnerCreated` event of the `LevelGenerator`
 
-To setup the listener for this event we can use the `SceneManager.sceneLoaded` event to notify the `GameStatManager` when a new scene is loaded. We can then look to see if a `RogueWaveGameMode` is present. If it is we subscribe to the `OnSpawnerCreated` or the associated `LevelGenerator`. When a spawner is created we can then subscribe to the `OnDestroyed` event. It is in this event that we will increment our stat.
+To setup the listener for this event we can use the `SceneManager.sceneLoaded` event to notify the `GameStatManager` when a new scene is loaded. We can then look to see if a `RogueWaveGameMode` is present. If it is we subscribe to the `OnSpawnerCreated` in the associated `LevelGenerator`. When a spawner is created we can then subscribe to the `OnDestroyed` event. It is in this event that we will increment our stat.
 
 ![image](https://github.com/TheWizardsCode/RogueWave/assets/250240/f58f7ae2-c3b2-4f4e-8188-0cba2c4723ec)
 
