@@ -22,17 +22,32 @@ In order to update this stat the `GameStatsManager` needs to know about it. So w
 
 ![image](https://github.com/TheWizardsCode/RogueWave/assets/250240/9a40e8b1-8737-4ea0-9936-76b784c00706)
 
-Updating this stat requires us to subscribe to the `OnDestroyed` event of all spawners. To subscribe to this we need to know when a spawner is created by the level generator. This requires that we are subscribed to the `OnSpawnerCreated` event of the `LevelGenerator`. But we cannot have a reference to the Level Generator in the `GameStatManager` since this is a persistent object across scenes and the `LevelGenerator` is only available in scenes that contain a level.
+Updating this stat requires us to subscribe to the `OnDestroyed` event of all spawners. To subscribe to this we need to know when a spawner is created by the level generator. This requires that we are subscribed to the `OnSpawnerCreated` event of the `LevelGenerator`
 
-To solve this problem we can use the `SceneManager.sceneLoaded` event to notify the `GameStatManager` when a new scene is loaded. We can then look to see if a `LevelGenerator` is present. If it is we subscribe to the `OnSpawnerCreated`. When a spawner is created we can then subscribe to the `OnDestroyed` event. It is in this event that we will increment our stat.
+To setup the listener for this event we can use the `SceneManager.sceneLoaded` event to notify the `GameStatManager` when a new scene is loaded. We can then look to see if a `RogueWaveGameMode` is present. If it is we subscribe to the `OnSpawnerCreated` or the associated `LevelGenerator`. When a spawner is created we can then subscribe to the `OnDestroyed` event. It is in this event that we will increment our stat.
 
-![image](https://github.com/TheWizardsCode/RogueWave/assets/250240/50b9b5b1-bd77-4a05-8762-f29aff3ffad4)
+![image](https://github.com/TheWizardsCode/RogueWave/assets/250240/f58f7ae2-c3b2-4f4e-8188-0cba2c4723ec)
 
-We also need to keep a record of the spawners we have subscribed to so that we can unsubscribe from their events. Failing to do so will result in a memory leak. There are two situations in which we will need to unsubscribe these, upon disabling the `GameStatsManager` and if a new scene is loaded before the spawner is destroyed.
+We also need to keep a record of the spawners we have subscribed to so that we can unsubscribe from their events. Failing to do so will result in a memory leak. We will therefore need to unsubscribe when destroying the `GameStatsManager`.
 
-![image](https://github.com/TheWizardsCode/RogueWave/assets/250240/2d63f8ab-e04e-4742-acf1-a7fd3c4e0277)
+![image](https://github.com/TheWizardsCode/RogueWave/assets/250240/29d25cb6-8508-4ca4-a878-612360935cc1)
+
+## Testing
+
+You can test in the editor fairly easily:
+
+* Start the game
+* Click the "Dump Stats and Achievements to Console" button in the `GameStatsManager`
+* Destroy a spawner (hint set the health in the `HealthManager` to 0 rather than spending time fighting enemies and shooting the spawner)
+* Click the "Dump Stats and Achievements to Console" button in the `GameStatsManager`
+* Verify that the count has increased one
+
+If you test this now and have steam enabled the dump the dump will show you that steam is not yet updating. We'll cover that next.
 
 ## Enabling in Steam
 
 Enabling this stat in steam is super simple since our `GameStatManager` will automatically sent stat changes to Steam if it is enabled. So all you need to do is configure steam to recognize the stat key:
 
+![image](https://github.com/TheWizardsCode/RogueWave/assets/250240/6f6b6c72-7e3a-42a0-ac39-66b3ebb56d9f)
+
+Don't forget to publish the changes, then rerun the above test.
