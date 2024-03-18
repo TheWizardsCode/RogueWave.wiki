@@ -57,14 +57,24 @@ Don't forget to publish the changes, then rerun the above test.
 
 Now that we have a stat we can add an Achievement related to it. We'll add an achievement that unlocks when 5 spawners have been destroyed.
 
-## Creating the Scriptable Object
+## Creating the Achievement
 
 As with stats we store the details of our Achievement in a Scriptable Object. To create a new one follow these steps:
-
 
 * Right click in `Assets/_Dev/Resources/Game Stats`
 * Select `Create -> Rogue Wave -> Stats -> Achievement`
 * Name the Achievement (in our case we will use "Spawners Destroyed (5)")
 * Configure the achievement in the inspector:
 
-![image](https://github.com/TheWizardsCode/RogueWave/assets/250240/c23ae27b-139f-4818-920e-5683824967ea)
+![image](https://github.com/TheWizardsCode/RogueWave/assets/250240/c3c4c532-a132-4d5d-a496-1d582febcffb)
+
+That is it, you don't need to do anything else to enable the achievement in game, although if you are using SteamWorks there is still a little work to do.
+
+## Enabling Achievements in SteamWorks
+
+You need to add an equivalent achievement to SteamWorks. Be sure to use the same Key:
+
+![image](https://github.com/TheWizardsCode/RogueWave/assets/250240/ecea409b-4701-41ce-b188-000306581ccd)
+
+That's it, you are done. This Steam achievement should now unlock.
+
