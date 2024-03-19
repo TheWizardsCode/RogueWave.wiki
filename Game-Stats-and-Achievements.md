@@ -4,58 +4,60 @@ Game stats are always tracked on the client, when running via Steam they are als
 
 # Adding a Simple Count Stat
 
-In this section we will add a counter for the number of spawners destroyed. 
+In this section we will add a simple count of enemies killed.
 
 ## Adding the Stat
 
 * Right click in `Assets/_Dev/Resources/Game Stats`
 * Select `Create -> Rogue Wave -> Stats -> Game Stat`
-* Name the stat (in our case we will use "Spawners Destroyed")
+* Name the stat (in our case we will use "Generic Enemies Killed" as this will be the catch-all stat for enemy kills, we may add other stats for specific types of enemies later)
 * Configure the stat in the inspector:
 
-![image](https://github.com/TheWizardsCode/RogueWave/assets/250240/c8437469-dd78-4bd5-a682-40e79d9f9d9c)
+![image](https://github.com/TheWizardsCode/RogueWave/assets/250240/f5b4a852-0bd0-498f-bf07-3770861c539c)
 
 ## Updating the Stat in Code
 
-In order to update this stat the `GameStatsManager` needs to know about it. So we create a field in the component class to store it and drag the scriptable object in.
+In order to update this stat we will need access to it in the `BasicEnemyController`, so we add it as a field:
 
-![image](https://github.com/TheWizardsCode/RogueWave/assets/250240/a8d8d441-0b86-4dc8-96cb-2bc5fb9d51f2)
+![image](https://github.com/TheWizardsCode/RogueWave/assets/250240/c509d697-3e59-4dd7-b99d-f1cdd68fe742)
 
-![image](https://github.com/TheWizardsCode/RogueWave/assets/250240/9a40e8b1-8737-4ea0-9936-76b784c00706)
+We can then add our stat to this field as a default value. This will result in enemies using this stat, but we will be able to override it in individual enemies if we want to do per enemy counts.
 
-Updating this stat requires us to subscribe to the `OnDestroyed` event of all spawners. To subscribe to this we need to know when a spawner is created by the level generator. This requires that we are subscribed to the `OnSpawnerCreated` event of the `LevelGenerator`
+![image](https://github.com/TheWizardsCode/RogueWave/assets/250240/8fabd25b-fe65-43d4-9d28-c520dbb05c72)
 
-To setup the listener for this event we can use the `SceneManager.sceneLoaded` event to notify the `GameStatManager` when a new scene is loaded. We can then look to see if a `RogueWaveGameMode` is present. If it is we subscribe to the `OnSpawnerCreated` in the associated `LevelGenerator`. When a spawner is created we can then subscribe to the `OnDestroyed` event. It is in this event that we will increment our stat.
+Note that is you add this default after some enemies have been created it will not be set in those pre-existing enemies. You will need to add it manually.
 
-![image](https://github.com/TheWizardsCode/RogueWave/assets/250240/f58f7ae2-c3b2-4f4e-8188-0cba2c4723ec)
+Next we need to increment this counter when the enemy is killed. This is handled in the `Die()` method of the `BasicEnemyController`:
 
-We also need to keep a record of the spawners we have subscribed to so that we can unsubscribe from their events. Failing to do so will result in a memory leak. We will therefore need to unsubscribe when destroying the `GameStatsManager`.
+![image](https://github.com/TheWizardsCode/RogueWave/assets/250240/8e8badc3-9e13-48b6-8426-d8912fb8e2c4)
 
-![image](https://github.com/TheWizardsCode/RogueWave/assets/250240/29d25cb6-8508-4ca4-a878-612360935cc1)
-
-## Testing
+### Testing
 
 You can test in the editor fairly easily:
 
 * Start the game
 * Click the "Dump Stats and Achievements to Console" button in the `GameStatsManager`
-* Destroy a spawner (hint set the health in the `HealthManager` to 0 rather than spending time fighting enemies and shooting the spawner)
+* Kill at least one enemy
 * Click the "Dump Stats and Achievements to Console" button in the `GameStatsManager`
 * Verify that the count has increased one
 
 If you test this now and have steam enabled the dump the dump will show you that steam is not yet updating. We'll cover that next.
 
-## Enabling in Steam
+That's it. Exactly where you will update the stat will vary with different stats, but the basic process is the same.
 
-Enabling this stat in steam is super simple since our `GameStatManager` will automatically sent stat changes to Steam if it is enabled. So all you need to do is configure steam to recognize the stat key:
+## Enabling in SteamWorks
 
-![image](https://github.com/TheWizardsCode/RogueWave/assets/250240/6f6b6c72-7e3a-42a0-ac39-66b3ebb56d9f)
+Enabling this stat in steam is super simple since our `GameStatManager` will automatically send stat changes to Steam if it is enabled. All you need to do is configure steam to recognize the stat key:
+
+![image](https://github.com/TheWizardsCode/RogueWave/assets/250240/5bbfb3b9-f9fa-431b-8ee0-b30b678fe5b8)
 
 Don't forget to publish the changes, then rerun the above test.
 
 ## Adding an Achievement
 
-Now that we have a stat we can add an Achievement related to it. We'll add an achievement that unlocks when 5 spawners have been destroyed.
+Now that we have a stat we can add an Achievement related to it. We'll add an achievement that unlocks when 20 generic enemies have been killed. 
+
+At this point it is worth noting that SteamWorks will handle achievements for you. If you do not intend to release outside of Steam then you could use their system which will remove a little local CPU. In this doc, however, we will assume that you want the option to release outside of Steam.
 
 ## Creating the Achievement
 
@@ -63,18 +65,54 @@ As with stats we store the details of our Achievement in a Scriptable Object. To
 
 * Right click in `Assets/_Dev/Resources/Game Stats`
 * Select `Create -> Rogue Wave -> Stats -> Achievement`
-* Name the Achievement (in our case we will use "Spawners Destroyed (5)")
+* Name the Achievement (in our case we will use "Generic Enemies Killed (20)")
 * Configure the achievement in the inspector:
 
-![image](https://github.com/TheWizardsCode/RogueWave/assets/250240/36517bfd-fb57-4a37-ac36-dca1abd0d04e)
+![image](https://github.com/TheWizardsCode/RogueWave/assets/250240/1c32db3f-f78f-4456-af48-a73e90f30434)
 
-That is it, you don't need to do anything else to enable the achievement in game, although if you are using SteamWorks there is still a little work to do.
+That is it, you don't need to do anything else to enable the achievement in game, although if you are using Steamworks there is still a little work to do. You can test it in the same way you test the stats above.
 
-## Enabling Achievements in SteamWorks
+## Enabling Achievements in Steamworks
 
-You need to add an equivalent achievement to SteamWorks. Be sure to use the same Key:
+You need to add an equivalent achievement to Steamworks. Be sure to use the same Key:
 
-![image](https://github.com/TheWizardsCode/RogueWave/assets/250240/ecea409b-4701-41ce-b188-000306581ccd)
+![image](https://github.com/TheWizardsCode/RogueWave/assets/250240/1295bc90-5202-4b64-a3fa-e79f2e900c93)
 
 That's it, you are done. This Steam achievement should now unlock.
 
+------------------------------------------
+
+Let's look at another example, we will add a counter for the number of spawners destroyed. By doing this we will be making it super easy to create a similar Enemies Killed Count, since the code changes are the same for each. So we'll do that at the same time.
+
+## Adding the Stat
+
+* Right click in `Assets/_Dev/Resources/Game Stats`
+* Select `Create -> Rogue Wave -> Stats -> Game Stat`
+* Name the stat (in our case we will use "Spawners Spawned")
+* Configure the stat in the inspector:
+
+![image](https://github.com/TheWizardsCode/RogueWave/assets/250240/c8437469-dd78-4bd5-a682-40e79d9f9d9c)
+
+Now repeat this process to create a `Generic Enemies Spawned` stat:
+
+![image](https://github.com/TheWizardsCode/RogueWave/assets/250240/333ef4c2-e62f-49c8-aae7-e75d0544c7be)
+
+## Updating the Stat in Code
+
+In order to update this stat we will need access to it in the `BasicEnemyController`, so, just as above, we add it as a field:
+
+![image](https://github.com/TheWizardsCode/RogueWave/assets/250240/b27fec09-342b-4265-a54f-812e19920c2f)
+
+We can then add our Generic Enemy Spawned stat to this field as a default value, just as above:
+
+![image](https://github.com/TheWizardsCode/RogueWave/assets/250240/835b7176-bdaa-45f6-a895-28bf0d9a4179)
+
+In this case we want to count the number of spawners separately from the generic enemy spawns. So we change the setting for our spawner prefabs, while we are at it we will create a new stat for `Spawners Destroyed` and add that to the Spawner controller too.
+
+![image](https://github.com/TheWizardsCode/RogueWave/assets/250240/6bbfa803-7d62-41e3-b28f-a1d755f92217)
+
+Our Spawners Destroyed stat will already be working since we wired up the code for that above. However, we still need to wire up the code to increment the spawner spawned counter. This is a simple matter of Adding a few lines to the OnEnable method. Note that we don't add this in start since we are using pooled objects which are enabled/disabled as they are brought into the game and destroyed. We also need to ignore the first OnEnable as that will be when we instantiate it to go into the pool: 
+
+![image](https://github.com/TheWizardsCode/RogueWave/assets/250240/3e4e0753-673e-4cd0-a3cd-019ceb346a23)
+
+That's it, testing, Steamworks enablement and achievements are identical to the steps above.
