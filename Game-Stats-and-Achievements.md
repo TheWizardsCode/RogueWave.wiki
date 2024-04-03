@@ -2,6 +2,20 @@ Game stats and achievements provide feedback to the player on how well they are 
  
 Game stats are always tracked on the client, when running via Steam they are also tracked by Steamworks. This document describes how to add a new stat and a new achievement.
 
+# Project Setup
+
+If you don't want Steam integration than you just need a few classes from Rogue Wave to make his work. You can find them in [Assets/_Dev/Runtime/Stats](https://github.com/TheWizardsCode/RogueWave/tree/dev/Assets/_Dev/Runtime/Stats).
+
+If you want to add Steam support then you will also need to install the open source [FacePunch.Steamworks](https://github.com/Facepunch/Facepunch.Steamworks). Once installed set a Scripting Define Symbol of `STEAMWORKS_ENABLED`. If you want to create a build without SteamWorks enabled then replace this symbol with `STEAMWORKS_DISABLED`.
+
+![image](https://github.com/TheWizardsCode/RogueWave/assets/250240/a03f21e8-ac7d-47d6-ab0d-ef78dc996200)
+
+Once installed you will need to make a `GameStatManager` component available in your scenes. This component is set to persist across scenes so you only need to add it once:
+
+![image](https://github.com/TheWizardsCode/RogueWave/assets/250240/36de1f1a-fcb4-4353-857d-5aea0a2cea29)
+
+That's it, you are now ready to start adding stats and achievements with, or without, SteamWorks integration.
+
 # Adding a Simple Count Stat
 
 In this section we will add a simple count of enemies killed.
