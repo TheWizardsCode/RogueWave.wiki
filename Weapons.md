@@ -13,3 +13,57 @@ An easy upgrade for weapons is to enable them to fire more powerful ammunition. 
 7. Set other values as you see fit
 
 That's it. Your recipe will now be offered alongside all other recipes in the game.
+
+# Passive Weapons
+
+Passive Weapons are ones that are equipped but do not need to be fired. They auto-fire in specific patterns. They are ideal for keeping hordes of enemies at bay. 
+
+In this section we will create a Passive Destruction Beam passive weapon. This will fire a beam in each of four directions every x seconds. Destroying the first enemy they come into contact with.
+
+## Create the Passive Weapon Object
+
+This is the actual weapon object that will be attached to the player when equipped.
+
+1. Create a new script called `PassiveDestructorBeam` which extends `Passive Weapon` in `Assets/_Dev/Runtime/Passive`
+2. Open up `Assets/_Dev/Scenes Dev/Weapon Dev`
+3. Open the prefab `Assets/_Dev/Prefabs/Player/Dev/RW_Weapon_Dev_Character`
+4. Create an empty game as a child of the root object, rename it to `Passive Destruction Beam`
+5. Add `Neo Serialized Game Object`
+6. Add `Audio Source` and set the Output to `Spatial Effects` in the `RogueWave_AudioMixer`, turn off `Play On Awake`
+7. Add `PassiveDestructorBeam` component, configure the settings (paying special attention to the layers used)
+8. Create a prefab of the weapon in `Assets/_Dev/Prefabs/Weapons/Passive`
+9. Click the `Register Prefab With SaveGameManager` button on the prefab
+
+At this point you can startup the scene and you should see the following error message appearing periodically in the console:
+
+![image](https://github.com/TheWizardsCode/RogueWave/assets/250240/67783fa6-162d-483d-9ddd-264f4aab37f0)
+
+We now need to add the Weapon effects. If you use the NeoFPS modular firearm system you then configure the weapon as you would any other NeoFPS weapon and the PassiveWeapon will pull the trigger periodically for you. Alternatively, you can override the `Fire` method in the `PassiveDestructorBeam` class and implement the weapon. Add any model objects you need below the root of the weapon prefab.
+
+## Create the Passive Weapon Pickup
+
+This will be created by the nanobots or found in the level during play. Once collected the Passive Weapon will be equipped.
+
+1. Create an Empty Object and call it "Passive Destruction Beam Pickup"
+2. Add `Audio Source` and set the Output to `Spatial Effects` in the `RogueWave_AudioMixer`, turn off `Play On Awake`, add a pickup sound such as `Audio Pickup Weapon`
+3. Add `Neo Serialized Game Object`
+4. Add a Sphere Collider trigger of radius 0.5
+5. Add Pickup Trigger Zone
+5. Add a model or billboard as a child
+6. Add Passive Pickup, Add the Passive Weapon Prefab and a suitable display mesh for this item
+7. Make it into a prefab
+8. Click the `Register Prefab With SaveGameManager` button on the prefab
+
+## Create the Passive Weapon Recipe
+
+The recipe is needed to enable the nanobots to build the weapon.
+
+1. `Create -> Rogue Wave -> Recipe -> Passive Item Pickup` name it `Passive Destruction Beam Pickup`
+2. Is Power Up
+3. Is Consumble
+5. Is not Stackable
+6. Set the Item Pickup to the passive item pickup created above
+
+## Finalizing
+
+1. Remove the weapon from the test character
