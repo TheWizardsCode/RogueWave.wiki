@@ -13,8 +13,17 @@ This document introduces how to create and manage enemies.
 * Add an `Audio Source`
 * Add an `Enemy Juicer`
 * Add a `Pooled Object`
-* Configure each of these components, each field should have a Tooltip
-* Create a prefab
+
+Now we will setup the model
+
+* Add an appropriate collider
+* Add a `Basic Damage Handler`
+* Add a `Simple Surface`
+
+
+Configure each of these components, each field should have a Tooltip
+
+Create a prefab
 
 
 
