@@ -83,6 +83,16 @@ By setting a bounding box we can limit where on the map a tile can be placed. Th
 
 So now we can create "zones" in which only certain kinds of tiles can be found. This enables us to control the generation of the level a little more. However, it is still started with random placement of tiles. Can we assert even more control over our level design? Yes, we can. Read on.
 
+## Tile Prefab
+
+The tile prefab is the GameObject that will be spawned into the level at that location. It defines the content of the tile. This section describes how to construct one.
+
+The easiest starting point is to duplicate the `Assets/_Dev/Prefabs/Tiles/Completely Empty.prefab` or `Assets/_Dev/Prefabs/Tiles/Mostly Empty.prefab` objects based on your needs.
+
+
+
+
+
 # Pre-Placed Tiles
 
 While an entirely procedural level is cool, and a constrained procedural algorithm is cooler, a good game will have some specific goals and targets for the player. This is where the `Pre-Placed Tiles` in the `LevelDefinition` come into play.
