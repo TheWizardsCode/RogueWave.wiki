@@ -44,8 +44,6 @@ Alternatively, you can override the `Fire` method in the `PassiveDestructorBeam`
 
 ```
 PlayFireSFX();
-
-m_NextFireTime = Time.timeSinceLevelLoad + m_Cooldown;
 ``` 
 
 For either approach any model objects you need should be immediately below the root of the weapon prefab.
@@ -56,28 +54,29 @@ Once you have a working weapon it is time to integrate it is time to insert it i
 
 ## Create the Passive Weapon Pickup
 
-This will be created by the nanobots or found in the level during play. Once collected the Passive Weapon will be equipped.
+The pickup is the object that will be created by the nanobots or found in the level during play. Once collected the Passive Weapon will be equipped.
 
 1. Create an Empty Object and call it "Passive Destruction Beam Pickup"
+1. Set the layer to `Trigger Zones`
 2. Add `Audio Source` and set the Output to `Spatial Effects` in the `RogueWave_AudioMixer`, turn off `Play On Awake`, add a pickup sound such as `Audio Pickup Weapon`
 3. Add `Neo Serialized Game Object`
 4. Add a Sphere Collider trigger of radius 0.5
 5. Add Pickup Trigger Zone
+6. Add Passive Pickup, Add the Passive Weapon Prefab and a suitable display mesh for this item (we will add the Recipe value in the next section)
 5. Add a model or billboard as a child
-6. Add Passive Pickup, Add the Passive Weapon Prefab and a suitable display mesh for this item
-7. Make it into a prefab
+7. Make it into a prefab in `Assets/_Dev/Resources/Prefabs/Pickups/Weapons/Passive`
 8. Click the `Register Prefab With SaveGameManager` button on the prefab
 
 ## Create the Passive Weapon Recipe
 
 The recipe is needed to enable the nanobots to build the weapon.
 
-1. `Create -> Rogue Wave -> Recipe -> Passive Item Pickup` name it `Passive Destruction Beam Pickup`
+1. in `Assets/_Dev/Resources/Recipes/Weapon/Passive` right click and select `Create -> Rogue Wave -> Recipe -> Passive Item Pickup` name it `Passive Destruction Beam Pickup`
+1. Setup the pickup as needed (minimal settings are below)
 2. Is Power Up
 3. Is Consumble
 5. Is not Stackable
 6. Set the Item Pickup to the passive item pickup created above
+7. in the item pickup set the recipe to this one
 
-## Finalizing
-
-1. Remove the weapon from the test character
+You should now be able to create a scene with a pickup already in it and collect the weapon. The Nanobots should now offer to build it when possible.
