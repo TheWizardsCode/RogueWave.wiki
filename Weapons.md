@@ -38,7 +38,21 @@ At this point you can startup the scene and you should see the following error m
 
 ![image](https://github.com/TheWizardsCode/RogueWave/assets/250240/67783fa6-162d-483d-9ddd-264f4aab37f0)
 
-We now need to add the Weapon effects. If you use the NeoFPS modular firearm system you then configure the weapon as you would any other NeoFPS weapon and the PassiveWeapon will pull the trigger periodically for you. Alternatively, you can override the `Fire` method in the `PassiveDestructorBeam` class and implement the weapon. Add any model objects you need below the root of the weapon prefab.
+We now need to add the Weapon effects. If you use the NeoFPS modular firearm system you then configure the weapon as you would any other NeoFPS weapon and the PassiveWeapon will pull the trigger periodically for you. 
+
+Alternatively, you can override the `Fire` method in the `PassiveDestructorBeam` class and implement the weapon effects there. If you override the `Fire` method you will want to include the following two lines:
+
+```
+PlayFireSFX();
+
+m_NextFireTime = Time.timeSinceLevelLoad + m_Cooldown;
+``` 
+
+For either approach any model objects you need should be immediately below the root of the weapon prefab.
+
+You can see examples of passive weapons in `Assets/_Dev/Resources/Prefabs/Weapons/Passive`.
+
+Once you have a working weapon it is time to integrate it is time to insert it into the game. Delete the weapon from the Synthos prefab (being sure to apply any changes to the prefab first). Then move on to the next section.
 
 ## Create the Passive Weapon Pickup
 
