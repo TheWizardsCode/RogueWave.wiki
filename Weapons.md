@@ -16,9 +16,9 @@ That's it. Your recipe will now be offered alongside all other recipes in the ga
 
 # Passive Weapons
 
-Passive Weapons are ones that are equipped but do not need to be fired. They auto-fire in specific patterns. They are ideal for keeping hordes of enemies at bay. 
+Passive Weapons are ones that are equipped but do not need to be fired. They auto-fire in specific patterns, in game terms they are fired by Synthos, the small humanoid incarnation of the Nanobots. Passive weapons are ideal for keeping hordes of enemies at bay. 
 
-In this section we will create a Passive Destruction Beam passive weapon. This will fire a beam in each of four directions every x seconds. Destroying the first enemy they come into contact with.
+In this section we will create a Passive Destruction Beam weapon. This will fire a beam in two directions every x seconds. Destroying the first enemy they come into contact with.
 
 ## Create the Passive Weapon Object
 
@@ -26,11 +26,11 @@ This is the actual weapon object that will be attached to the player when equipp
 
 1. Create a new script called `PassiveDestructorBeam` which extends `Passive Weapon` in `Assets/_Dev/Runtime/Passive`
 2. Open up `Assets/_Dev/Scenes Dev/Weapon Dev`
-3. Open the prefab `Assets/_Dev/Prefabs/Player/Dev/RW_Weapon_Dev_Character`
+3. Open the prefab `Assets/_Dev/Resources/Prefabs/Player/Synthos - Nanobot Pawn.prefab`
 4. Create an empty game as a child of the root object, rename it to `Passive Destruction Beam`
 5. Add `Neo Serialized Game Object`
 6. Add `Audio Source` and set the Output to `Spatial Effects` in the `RogueWave_AudioMixer`, turn off `Play On Awake`
-7. Add `PassiveDestructorBeam` component, configure the settings (paying special attention to the layers used)
+7. Add `PassiveDestructorBeam` component, configure the settings (paying special attention to the layers used, probably this needs to be "Enemy")
 8. Create a prefab of the weapon in `Assets/_Dev/Prefabs/Weapons/Passive`
 9. Click the `Register Prefab With SaveGameManager` button on the prefab
 
