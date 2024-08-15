@@ -67,7 +67,7 @@ Enabling this stat in steam is super simple since our `GameStatManager` will aut
 
 Don't forget to publish the changes, then rerun the above test.
 
-## Adding an Achievement
+# Adding an Achievement
 
 Now that we have a stat we can add an Achievement related to it. We'll add an achievement that unlocks when 20 generic enemies have been killed. 
 
