@@ -61,7 +61,7 @@ That's it. Exactly where you will update the stat will vary with different stats
 
 ## Enabling in SteamWorks
 
-Enabling this stat in steam is super simple since our `GameStatManager` will automatically send stat changes to Steam if it is enabled. All you need to do is configure steam to recognize the stat key:
+Enabling this stat in steam is super simple since our `GameStatManager` will automatically send stat changes to Steam if it is enabled. All you need to do is configure steam to recognize the stat key, visit [Steamworks](https://partner.steamgames.com/) select your app, scroll down to `Community Presence` and select `Achievements`. Add your stat to the list:
 
 ![image](https://github.com/TheWizardsCode/RogueWave/assets/250240/5bbfb3b9-f9fa-431b-8ee0-b30b678fe5b8)
 
