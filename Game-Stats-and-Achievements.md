@@ -77,7 +77,7 @@ At this point it is worth noting that SteamWorks will handle achievements for yo
 
 As with stats we store the details of our Achievement in a Scriptable Object. To create a new one follow these steps:
 
-* Right click in `Assets/_Dev/Resources/Game Stats`
+* Right click in `Assets/_Dev/Resources/Achievements`
 * Select `Create -> Rogue Wave -> Stats -> Achievement`
 * Name the Achievement (in our case we will use "Generic Enemies Killed (20)")
 * Configure the achievement in the inspector:
