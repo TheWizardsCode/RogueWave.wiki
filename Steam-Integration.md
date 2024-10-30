@@ -28,4 +28,4 @@ This section covers setup that must be repeated each time you start a new develo
 
 The [Steam Overlay](https://partner.steamgames.com/doc/features/overlay) is a piece of the Steam user interface that can be activated over the top of almost any game launched through Steam. It lets the user access the friends list, web browser, chat, and in-game DLC purchasing.
 
-If you have set the Scripting Define Symbol of `STEAMWORKS_ENABLED` then the game will enable the Steam Overlay.
+If you have set the Scripting Define Symbol of `STEAMWORKS_ENABLED` then the game will enable the Steam Overlay automatically.
