@@ -71,7 +71,7 @@ And for good measure, here is one that increases the players health by 1 every 5
 
 ### Passive Weapon Upgrades
 
-Let's look at a slightly more complicated stat recipe. This one will allow us to modify the stats on a passive weapon. There are many PassiveWeapon, we might want to create Stat Recipes that will upgrade all passive weapons, in which case we can implement it in the same way as above, though we will need to iterate over all PassiveWeapons in the `Apply()` method. But what if we want to create an upgrade for a specific weapon. Well that's easy too. 
+Let's look at a slightly more complicated stat recipe. This one will allow us to modify the stats on a passive weapon. There are many PassiveWeapons, we might want to create Stat Recipes that will upgrade all passive weapons, in which case we can implement it in the same way as above, though we will need to iterate over all PassiveWeapons in the `Apply()` method. But what if we want to create an upgrade for a specific weapon. Well that's easy too. 
 
 In your `PassiveWeaponStatRecipe` simply add a field for the weapon prototype, then when you are iterating over the available weapons use this as a filter and send only that weapon to the `base.Apply(Monobehaviour)` method. An alternative approach would be to filter on weapon type (affecting a subset of PassiveWeapons). In fact you can filter the list of weapons in any way desired.
 
@@ -81,7 +81,7 @@ Here's the recipe for the Pistol weapon:
 
 ![image](https://github.com/TheWizardsCode/RogueWave/assets/250240/acfb2d3f-f20c-4e28-a395-1141ba528b18)
 
-We try to ensure that there are tooltips for all fields and thus we will not describe each field in full here, we will describe the purpose of groups of fields.
+We try to ensure that there are tooltips for all fields and thus we will not describe each field in full here, instead we will describe the purpose of groups of fields, see tooltips for more details on specific fields.
 
 The first section is fairly self-explanatory. It is the data for the UI.
 
