@@ -5,7 +5,7 @@ The tutorial system is designed to be fairly flexible, allowing tutorial steps t
 
 ## Tutorial Manager
 
-Create a new game object in your main scene and add the Tutorial Manager. Setup the few parameters it needs, and you are done with this step.
+Create a new game object in your main scene and add the Tutorial Manager. Setup the few parameters it needs and check the Audio Source, which will be added automatically, if necessary, is also setup how you want it. That's it, you are done with this step.
 
 ## Tutorial Steps
 
