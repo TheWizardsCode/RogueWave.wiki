@@ -1,5 +1,16 @@
 In this document we will describe how to create a level from scratch.
 
+# Test Environment
+
+Before we get into the nitty gritty lets look at the easiest way to build a test environment for your new level.
+
+* Open the scene `Assets/_Dev/Scenes Dev/Level Dev.unity`
+* If you want a specific player configuration for your tests set this up in `Starting Recipes Run` of `RogueWave_Test_Game_Mode`
+* When you have created the level (see below) drag its definition into the `Campaign.Levels` field of the `Campaign Manager` object
+* Hitting play will launch you straight into your defined level
+
+# Level Structure
+
 Levels are created using a combination of placed tiles and Wave Function Collapse. Placed tiles can be defined to be in a specific location or randomly within a bounded area. These are placed first; this is then followed by the generation of the rest of the level using a Wave Function Collapse algorithm. For the purposes of this document how this algorithm works is not important, therefore this document will focus on how to control the generation of the level using this algorithm.
 
 The following Scriptable Objects are important to the generation of a level (each is discussed in more detail below):
